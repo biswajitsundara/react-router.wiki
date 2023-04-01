@@ -9,7 +9,7 @@ React Router is a popular open-source routing library for React applications.
 * Setup a react project `npm create vite@latest react-router-project -- --template react`
 * Then change to the directory `cd react-router-project`
 * Install the npm dependencies `npm install`
-* Install react router `npm install react-roter-dom@6` 
+* Install react router `npm install react-router-dom@6` 
 
 Home Page - https://reactrouter.com/en/main
 
