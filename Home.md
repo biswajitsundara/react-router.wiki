@@ -11,5 +11,17 @@ React Router is a popular open-source routing library for React applications.
 * Install the npm dependencies `npm install`
 * Install react router `npm install react-router-dom@6` 
 
+## Add Browser Router
+* Go to `src\main.jsx`
+* Bring the browser router `import { BrowserRouter } from 'react-router-dom'`
+* Wrap BrowserRouter with the app component.
+```console
+<React.StrictMode>
+    <BrowserRouter>
+    <App />
+    </BrowserRouter>
+  </React.StrictMode>
+```
+
 Home Page - https://reactrouter.com/en/main
 
